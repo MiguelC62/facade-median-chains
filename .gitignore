@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+# data and outputs are never committed (SMN data must not be published; large outputs go to Zenodo)
+data-raw/
+output/
+verification/data/
+verification/results/
+*.parquet
+*.nc
+*.zip

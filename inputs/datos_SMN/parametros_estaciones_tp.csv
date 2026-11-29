@@ -1,0 +1,11 @@
+nombre,estacion,latitud,longitud,elevacion,tp,kgc
+BAR,Bariloche,-41.14884,-71.1628,841,5,C
+BSAS,Buenos Aires,-34.590171,-58.48368,31,4,C
+CR,Comodoro Rivadavia,-45.78784,-67.468844,54,5,B
+LQ,La Quiaca,-22.1038,-65.60125,3457,4,B
+MDZ,Mendoza,-32.894739,-68.872784,822,4,B
+NQN,Neuquén,-38.9516,-68.1474,269,4,B
+PIL,Pilar,-31.6681,-63.882,335,4,C
+RGL,Río Gallegos,-51.612078,-69.305858,16,5,B
+TUC,Tucumán,-26.83377,-65.1068,450,5,C
+USH,Ushuaia,-54.847713,-68.307876,33,5,E

@@ -1,0 +1,15 @@
+# Versions used to produce dataset v7 of the article (Python 3.14.2)
+pandas==3.0.5
+numpy==2.5.2
+scipy==1.18.1
+pvlib==0.16.1
+pyarrow==25.0.1
+matplotlib
+h5py
+python-calamine      # reading the original SMN spreadsheets
+# optional, only for input downloads and preparation:
+xarray               # ERA5 processing
+netCDF4
+cdsapi               # CAMS/ERA5 downloads (verification sites)
+rasterio             # Köppen-Geiger maps
+# earthengine-api    # MODIS albedo for the verification sites (prepare_baseline_inputs.py)
