@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the article and this repository."
-title: "facade-median-chains: code and data for 'The ensemble median as an estimate of façade irradiance and BIPV energy without plane-of-array measurements'"
+title: "facade-median-chains: code and data for 'The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements'"
 type: software
 version: 1.0.0
 date-released: 2026-11-28
@@ -34,7 +34,7 @@ keywords:
   - solar irradiance
 preferred-citation:
   type: article
-  title: "The ensemble median as an estimate of façade irradiance and BIPV energy without plane-of-array measurements: verification and sources of uncertainty across 40 model chains"
+  title: "The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements: verification and sources of uncertainty across 40 model chains"
   authors:
     - family-names: Condori
       given-names: Miguel
