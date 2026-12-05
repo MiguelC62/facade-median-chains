@@ -3,7 +3,6 @@ message: "If you use this code or data, please cite the article and this reposit
 title: "facade-median-chains: code and data for 'The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements'"
 type: software
 version: 1.0.0
-date-released: 2026-11-28
 doi: 10.5281/zenodo.24512684
 repository-code: "https://github.com/MiguelC62/facade-median-chains"
 identifiers:
