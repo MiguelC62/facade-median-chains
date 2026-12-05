@@ -1,201 +1,201 @@
-surface,chain,rank_vs_reference,rank_vs_consensus,rMAE_vs_reference_pct,nMBE_vs_reference_pct,rMAE_vs_consensus_pct
-"Roof (S, optimal tilt)",Yang4_Perez,1,3,1.69,-0.2,1.25
-"Roof (S, optimal tilt)",Yang4_Muneer,2,16,1.75,-0.19,1.69
-"Roof (S, optimal tilt)",Yang5_Perez,3,10,1.75,0.33,1.3
-"Roof (S, optimal tilt)",Starke1_Perez,4,11,1.79,0.21,1.32
-"Roof (S, optimal tilt)",Yang5_Muneer,5,7,1.78,0.31,1.31
-"Roof (S, optimal tilt)",Starke1_Muneer,6,8,1.86,0.17,1.33
-"Roof (S, optimal tilt)",Paulescu1_Muneer,7,19,1.79,0.33,1.57
-"Roof (S, optimal tilt)",Paulescu1_Perez,8,14,1.79,0.38,1.32
-"Roof (S, optimal tilt)",Yang4_HDKR,9,21,1.89,-0.24,1.36
-"Roof (S, optimal tilt)",Yang5_HDKR,10,2,1.93,0.24,0.99
-"Roof (S, optimal tilt)",Starke1_HDKR,11,5,2.02,0.1,1.07
-"Roof (S, optimal tilt)",Engerer2_Perez,12,12,2.06,-0.03,1.46
-"Roof (S, optimal tilt)",Paulescu1_HDKR,13,6,1.93,0.41,1.17
-"Roof (S, optimal tilt)",Engerer2_Muneer,14,15,2.13,-0.06,1.56
-"Roof (S, optimal tilt)",Yang5_Bugler,15,37,2.48,0.03,2.96
-"Roof (S, optimal tilt)",Starke3_Perez,16,23,1.93,0.7,1.62
-"Roof (S, optimal tilt)",DIRINDEX_Perez,17,24,1.93,0.59,1.67
-"Roof (S, optimal tilt)",Starke3_Muneer,18,20,1.94,0.73,1.53
-"Roof (S, optimal tilt)",Engerer2_HDKR,19,17,2.33,-0.2,1.4
-"Roof (S, optimal tilt)",Starke3_HDKR,20,1,2.06,0.74,0.98
-"Roof (S, optimal tilt)",DIRINDEX_Muneer,21,18,2.0,0.64,1.52
-"Roof (S, optimal tilt)",DIRINDEX_HDKR,22,4,2.18,0.48,1.22
-"Roof (S, optimal tilt)",Starke1_Bugler,23,38,2.64,-0.14,3.07
-"Roof (S, optimal tilt)",DIRINT_Perez,24,27,2.06,0.79,1.77
-"Roof (S, optimal tilt)",Yang4_Bugler,25,39,2.45,-0.45,3.62
-"Roof (S, optimal tilt)",Paulescu1_Bugler,26,35,2.53,0.57,2.48
-"Roof (S, optimal tilt)",DIRINT_HDKR,27,13,2.29,0.75,1.49
-"Roof (S, optimal tilt)",DIRINDEX_Bugler,28,36,2.78,0.3,2.86
-"Roof (S, optimal tilt)",DIRINT_Muneer,29,26,2.11,0.8,1.83
-"Roof (S, optimal tilt)",DISC_Perez,30,30,2.28,1.03,2.02
-"Roof (S, optimal tilt)",Starke3_Bugler,31,32,2.59,0.8,2.17
-"Roof (S, optimal tilt)",BRL_Muneer,32,25,2.43,0.94,1.65
-"Roof (S, optimal tilt)",Engerer2_Bugler,33,40,3.16,-0.58,3.78
-"Roof (S, optimal tilt)",DISC_Muneer,34,28,2.37,1.01,2.0
-"Roof (S, optimal tilt)",BRL_Perez,35,29,2.46,1.08,2.02
-"Roof (S, optimal tilt)",DISC_HDKR,36,22,2.61,0.87,1.79
-"Roof (S, optimal tilt)",BRL_HDKR,37,9,2.62,0.95,1.27
-"Roof (S, optimal tilt)",DIRINT_Bugler,38,31,2.97,0.82,2.14
-"Roof (S, optimal tilt)",DISC_Bugler,39,33,3.34,0.77,2.39
-"Roof (S, optimal tilt)",BRL_Bugler,40,34,3.43,0.91,2.5
-Façade S (equator-facing),Yang4_Perez,1,9,3.96,-0.32,3.33
-Façade S (equator-facing),Starke1_Perez,2,2,4.28,0.45,3.2
-Façade S (equator-facing),Paulescu1_Perez,3,1,4.28,0.46,2.9
-Façade S (equator-facing),Yang5_Perez,4,3,4.13,0.75,3.11
-Façade S (equator-facing),Yang4_HDKR,5,15,4.61,-0.33,4.03
-Façade S (equator-facing),Engerer2_Perez,6,8,4.98,0.13,3.7
-Façade S (equator-facing),Starke1_HDKR,7,6,4.98,0.31,3.39
-Façade S (equator-facing),Yang5_HDKR,8,4,4.75,0.68,3.32
-Façade S (equator-facing),Yang4_Muneer,9,25,4.85,-0.22,6.05
-Façade S (equator-facing),Paulescu1_HDKR,10,11,4.84,0.55,3.85
-Façade S (equator-facing),Paulescu1_Muneer,11,22,5.17,0.19,5.19
-Façade S (equator-facing),Starke3_Perez,12,10,4.48,1.12,3.4
-Façade S (equator-facing),Yang5_Bugler,13,36,5.83,0.22,7.05
-Façade S (equator-facing),Starke1_Muneer,14,20,5.29,0.45,5.15
-Façade S (equator-facing),Engerer2_HDKR,15,12,5.67,-0.07,3.75
-Façade S (equator-facing),Yang5_Muneer,16,23,5.01,0.82,5.32
-Façade S (equator-facing),DIRINDEX_Perez,17,16,4.89,1.6,4.26
-Façade S (equator-facing),Starke1_Bugler,18,38,6.22,-0.23,7.53
-Façade S (equator-facing),Starke3_HDKR,19,5,5.07,1.17,3.65
-Façade S (equator-facing),Yang4_Bugler,20,40,5.78,-0.76,8.7
-Façade S (equator-facing),Starke3_Muneer,21,24,5.39,1.04,5.19
-Façade S (equator-facing),Paulescu1_Bugler,22,35,6.02,0.7,6.55
-Façade S (equator-facing),DIRINT_Perez,23,17,5.18,1.83,4.2
-Façade S (equator-facing),Engerer2_Muneer,24,28,6.04,0.37,6.03
-Façade S (equator-facing),DIRINDEX_HDKR,25,7,5.55,1.67,3.34
-Façade S (equator-facing),Starke3_Bugler,26,30,6.07,1.21,5.73
-Façade S (equator-facing),BRL_Perez,27,18,5.84,1.65,4.36
-Façade S (equator-facing),DIRINT_HDKR,28,14,5.79,1.86,4.21
-Façade S (equator-facing),DIRINDEX_Bugler,29,31,6.59,1.5,6.22
-Façade S (equator-facing),Engerer2_Bugler,30,39,7.42,-0.75,8.66
-Façade S (equator-facing),BRL_HDKR,31,13,6.4,1.34,4.29
-Façade S (equator-facing),DISC_Perez,32,27,5.94,2.59,5.13
-Façade S (equator-facing),DIRINDEX_Muneer,33,32,6.18,2.12,6.73
-Façade S (equator-facing),BRL_Muneer,34,29,6.92,1.18,5.51
-Façade S (equator-facing),DIRINT_Muneer,35,34,6.45,1.97,6.82
-Façade S (equator-facing),BRL_Bugler,36,33,8.01,1.07,6.4
-Façade S (equator-facing),DIRINT_Bugler,37,26,7.04,2.23,4.79
-Façade S (equator-facing),DISC_HDKR,38,19,6.62,2.53,4.82
-Façade S (equator-facing),DISC_Bugler,39,21,7.84,2.63,5.03
-Façade S (equator-facing),DISC_Muneer,40,37,7.52,2.88,7.84
-Façade E,Paulescu1_Perez,1,4,8.3,-0.08,6.71
-Façade E,Yang4_Perez,2,10,7.8,-0.12,7.42
-Façade E,Starke3_Perez,3,8,8.68,-0.08,7.2
-Façade E,Yang4_HDKR,4,17,9.1,-0.1,8.26
-Façade E,Paulescu1_HDKR,5,14,9.32,-0.04,8.6
-Façade E,DIRINDEX_Perez,6,13,9.29,0.32,8.27
-Façade E,Yang5_Perez,7,3,8.01,0.66,7.51
-Façade E,Yang4_Muneer,8,28,9.62,0.04,9.45
-Façade E,Engerer2_Perez,9,9,9.71,0.31,8.13
-Façade E,Yang5_HDKR,10,1,9.15,0.48,7.35
-Façade E,Starke1_Perez,11,7,8.47,0.77,7.81
-Façade E,DIRINDEX_HDKR,12,5,10.81,0.22,7.38
-Façade E,Starke1_HDKR,13,2,9.74,0.55,7.67
-Façade E,Starke3_HDKR,14,12,9.92,-0.39,7.96
-Façade E,Yang5_Bugler,15,32,10.7,0.24,10.31
-Façade E,DIRINT_Perez,16,15,9.56,1.47,8.24
-Façade E,Paulescu1_Muneer,17,18,9.99,-0.48,8.19
-Façade E,Yang5_Muneer,18,19,9.8,0.66,8.32
-Façade E,BRL_Perez,19,22,11.37,0.25,9.58
-Façade E,Yang4_Bugler,20,40,10.61,-0.27,13.07
-Façade E,Engerer2_HDKR,21,6,11.23,0.1,7.31
-Façade E,Starke3_Muneer,22,11,10.5,-0.5,7.23
-Façade E,Starke1_Muneer,23,21,10.49,0.72,8.39
-Façade E,Paulescu1_Bugler,24,35,11.13,-0.29,11.17
-Façade E,Starke1_Bugler,25,31,11.46,0.36,10.07
-Façade E,DIRINDEX_Bugler,26,37,12.83,-0.11,12.88
-Façade E,DISC_Perez,27,29,11.0,2.41,10.03
-Façade E,Engerer2_Bugler,28,38,13.54,-0.11,13.35
-Façade E,BRL_HDKR,29,23,12.44,-0.44,8.75
-Façade E,DIRINT_HDKR,30,16,11.03,1.33,9.0
-Façade E,Starke3_Bugler,31,34,11.48,-0.71,10.72
-Façade E,DIRINDEX_Muneer,32,30,11.7,0.83,9.9
-Façade E,Engerer2_Muneer,33,27,12.14,0.64,9.81
-Façade E,BRL_Muneer,34,20,13.52,-0.57,8.35
-Façade E,DIRINT_Muneer,35,33,12.1,1.49,11.15
-Façade E,DISC_HDKR,36,26,12.69,2.17,9.71
-Façade E,DIRINT_Bugler,37,25,13.2,1.92,8.91
-Façade E,BRL_Bugler,38,36,15.17,-1.04,10.81
-Façade E,DISC_Muneer,39,39,14.13,2.64,13.01
-Façade E,DISC_Bugler,40,24,15.08,2.79,9.47
-Façade W,Paulescu1_Perez,1,4,9.25,-0.21,6.93
-Façade W,Starke3_Perez,2,6,9.43,0.5,7.66
-Façade W,Yang5_Perez,3,3,8.52,0.7,7.92
-Façade W,Paulescu1_HDKR,4,14,10.21,-0.13,9.02
-Façade W,Starke1_Perez,5,7,9.46,0.62,8.23
-Façade W,Yang5_HDKR,6,2,9.72,0.57,7.8
-Façade W,Yang4_Perez,7,13,8.67,-0.8,8.07
-Façade W,DIRINDEX_Perez,8,8,9.68,0.71,8.42
-Façade W,Engerer2_Perez,9,18,10.74,-0.5,8.87
-Façade W,Starke3_HDKR,10,9,10.65,0.28,8.45
-Façade W,Starke1_HDKR,11,5,10.69,0.46,8.03
-Façade W,Yang5_Bugler,12,33,11.3,0.48,10.5
-Façade W,Starke3_Muneer,13,11,11.25,0.15,7.64
-Façade W,Yang4_HDKR,14,24,9.92,-0.86,9.18
-Façade W,DIRINT_Perez,15,15,10.17,1.54,8.45
-Façade W,Yang5_Muneer,16,17,10.46,0.74,8.53
-Façade W,Yang4_Muneer,17,25,10.54,-0.7,9.46
-Façade W,Paulescu1_Muneer,18,12,10.94,-0.56,8.35
-Façade W,DIRINDEX_HDKR,19,1,11.27,0.68,7.44
-Façade W,Starke1_Muneer,20,19,11.53,0.63,8.63
-Façade W,Paulescu1_Bugler,21,37,12.15,-0.39,11.96
-Façade W,BRL_HDKR,22,20,13.3,0.07,8.99
-Façade W,Starke3_Bugler,23,31,12.32,0.33,9.92
-Façade W,Starke1_Bugler,24,35,12.56,0.36,10.8
-Façade W,Engerer2_Muneer,25,26,13.17,-0.18,10.0
-Façade W,BRL_Perez,26,21,12.24,0.69,9.91
-Façade W,DISC_Perez,27,29,11.6,2.55,10.37
-Façade W,Yang4_Bugler,28,40,11.53,-1.13,14.52
-Façade W,Engerer2_HDKR,29,10,12.18,-0.75,8.38
-Façade W,BRL_Muneer,30,22,14.39,-0.08,8.83
-Façade W,DIRINT_HDKR,31,16,11.66,1.46,9.29
-Façade W,DIRINDEX_Bugler,32,36,13.3,0.66,12.78
-Façade W,DIRINDEX_Muneer,33,30,12.34,1.28,10.41
-Façade W,BRL_Bugler,34,34,16.22,-0.12,10.52
-Façade W,DIRINT_Muneer,35,32,12.78,1.61,11.48
-Façade W,Engerer2_Bugler,36,39,14.68,-1.06,14.76
-Façade W,DISC_HDKR,37,28,13.35,2.38,9.98
-Façade W,DIRINT_Bugler,38,27,14.01,2.24,9.2
-Façade W,DISC_Muneer,39,38,14.88,2.84,13.32
-Façade W,DISC_Bugler,40,23,15.95,3.22,9.68
-Façade N (pole-facing),Yang5_Perez,1,22,7.09,0.38,10.11
-Façade N (pole-facing),Yang4_Perez,2,11,6.88,1.28,9.82
-Façade N (pole-facing),Starke1_Perez,3,23,7.72,0.41,10.35
-Façade N (pole-facing),Yang5_HDKR,4,18,11.01,-0.2,10.72
-Façade N (pole-facing),DISC_Perez,5,34,10.3,0.01,11.49
-Façade N (pole-facing),DIRINT_Perez,6,25,8.96,-0.94,9.45
-Façade N (pole-facing),DIRINDEX_Perez,7,24,8.67,1.29,10.82
-Façade N (pole-facing),Paulescu1_Perez,8,21,7.59,-1.78,9.21
-Façade N (pole-facing),Starke3_Perez,9,30,7.52,-1.95,9.58
-Façade N (pole-facing),Starke1_HDKR,10,19,12.01,-0.23,10.69
-Façade N (pole-facing),Yang5_Muneer,11,10,11.69,0.24,8.0
-Façade N (pole-facing),Yang4_HDKR,12,29,10.95,1.37,12.09
-Façade N (pole-facing),Engerer2_Perez,13,20,8.95,2.04,10.95
-Façade N (pole-facing),Yang5_Bugler,14,2,12.76,0.32,6.07
-Façade N (pole-facing),Paulescu1_HDKR,15,39,11.28,-1.86,12.94
-Façade N (pole-facing),Yang4_Muneer,16,26,11.31,1.56,9.21
-Façade N (pole-facing),BRL_Perez,17,40,10.02,-2.7,12.4
-Façade N (pole-facing),Starke1_Muneer,18,12,12.8,0.19,8.08
-Façade N (pole-facing),Yang4_Bugler,19,15,12.34,1.85,8.56
-Façade N (pole-facing),DIRINDEX_HDKR,20,6,13.73,1.07,9.27
-Façade N (pole-facing),Starke1_Bugler,21,3,13.9,0.29,6.5
-Façade N (pole-facing),Starke3_HDKR,22,35,11.7,-3.07,11.86
-Façade N (pole-facing),Paulescu1_Muneer,23,7,12.04,-2.66,8.2
-Façade N (pole-facing),Engerer2_HDKR,24,14,13.96,1.72,10.12
-Façade N (pole-facing),DIRINT_HDKR,25,33,13.97,-1.74,11.43
-Façade N (pole-facing),Starke3_Muneer,26,1,12.13,-3.13,6.28
-Façade N (pole-facing),DISC_HDKR,27,32,16.24,-0.98,11.12
-Façade N (pole-facing),Paulescu1_Bugler,28,16,13.17,-2.84,9.75
-Façade N (pole-facing),DISC_Muneer,29,36,17.72,0.22,12.01
-Façade N (pole-facing),DIRINT_Muneer,30,27,15.02,-1.22,9.89
-Façade N (pole-facing),DIRINT_Bugler,31,9,16.33,-1.13,9.59
-Façade N (pole-facing),Starke3_Bugler,32,5,13.28,-3.34,7.7
-Façade N (pole-facing),DISC_Bugler,33,28,19.19,0.32,10.41
-Façade N (pole-facing),DIRINDEX_Muneer,34,38,14.61,2.32,11.38
-Façade N (pole-facing),DIRINDEX_Bugler,35,17,15.87,2.23,9.15
-Façade N (pole-facing),BRL_HDKR,36,37,14.77,-4.45,11.17
-Façade N (pole-facing),Engerer2_Muneer,37,31,14.93,2.78,10.76
-Façade N (pole-facing),Engerer2_Bugler,38,13,16.2,3.03,8.35
-Façade N (pole-facing),BRL_Muneer,39,4,16.14,-4.44,8.49
-Façade N (pole-facing),BRL_Bugler,40,8,17.74,-4.81,6.15
+surface,chain,rank_vs_reference,rank_vs_consensus,nMAE_vs_reference_pct,nMBE_vs_reference_pct,nMAE_vs_consensus_pct
+"Roof (S, optimal tilt)",Yang4_Perez,1,3,1.54,-0.2,1.13
+"Roof (S, optimal tilt)",Yang4_Muneer,2,16,1.58,-0.19,1.52
+"Roof (S, optimal tilt)",Yang5_Perez,3,10,1.59,0.33,1.17
+"Roof (S, optimal tilt)",Starke1_Perez,4,11,1.62,0.21,1.19
+"Roof (S, optimal tilt)",Yang5_Muneer,5,7,1.6,0.31,1.18
+"Roof (S, optimal tilt)",Starke1_Muneer,6,8,1.67,0.17,1.2
+"Roof (S, optimal tilt)",Paulescu1_Muneer,7,19,1.61,0.33,1.42
+"Roof (S, optimal tilt)",Paulescu1_Perez,8,14,1.63,0.38,1.19
+"Roof (S, optimal tilt)",Yang4_HDKR,9,21,1.69,-0.24,1.22
+"Roof (S, optimal tilt)",Yang5_HDKR,10,2,1.73,0.24,0.89
+"Roof (S, optimal tilt)",Starke1_HDKR,11,5,1.81,0.1,0.96
+"Roof (S, optimal tilt)",Engerer2_Perez,12,12,1.87,-0.03,1.31
+"Roof (S, optimal tilt)",Paulescu1_HDKR,13,6,1.74,0.41,1.05
+"Roof (S, optimal tilt)",Engerer2_Muneer,14,15,1.92,-0.06,1.4
+"Roof (S, optimal tilt)",Yang5_Bugler,15,37,2.21,0.03,2.67
+"Roof (S, optimal tilt)",Starke3_Perez,16,23,1.75,0.7,1.46
+"Roof (S, optimal tilt)",DIRINDEX_Perez,17,24,1.75,0.59,1.5
+"Roof (S, optimal tilt)",Starke3_Muneer,18,20,1.74,0.73,1.37
+"Roof (S, optimal tilt)",Engerer2_HDKR,19,17,2.1,-0.2,1.26
+"Roof (S, optimal tilt)",Starke3_HDKR,20,1,1.85,0.74,0.89
+"Roof (S, optimal tilt)",DIRINDEX_Muneer,21,18,1.8,0.64,1.36
+"Roof (S, optimal tilt)",DIRINDEX_HDKR,22,4,1.95,0.48,1.1
+"Roof (S, optimal tilt)",Starke1_Bugler,23,38,2.36,-0.14,2.76
+"Roof (S, optimal tilt)",DIRINT_Perez,24,27,1.87,0.79,1.59
+"Roof (S, optimal tilt)",Yang4_Bugler,25,39,2.19,-0.45,3.26
+"Roof (S, optimal tilt)",Paulescu1_Bugler,26,35,2.26,0.57,2.23
+"Roof (S, optimal tilt)",DIRINT_HDKR,27,13,2.06,0.75,1.34
+"Roof (S, optimal tilt)",DIRINDEX_Bugler,28,36,2.48,0.3,2.57
+"Roof (S, optimal tilt)",DIRINT_Muneer,29,26,1.9,0.8,1.65
+"Roof (S, optimal tilt)",DISC_Perez,30,30,2.06,1.03,1.82
+"Roof (S, optimal tilt)",Starke3_Bugler,31,32,2.31,0.8,1.95
+"Roof (S, optimal tilt)",BRL_Muneer,32,25,2.18,0.94,1.49
+"Roof (S, optimal tilt)",Engerer2_Bugler,33,40,2.82,-0.58,3.4
+"Roof (S, optimal tilt)",DISC_Muneer,34,28,2.13,1.01,1.8
+"Roof (S, optimal tilt)",BRL_Perez,35,29,2.23,1.08,1.82
+"Roof (S, optimal tilt)",DISC_HDKR,36,22,2.34,0.87,1.61
+"Roof (S, optimal tilt)",BRL_HDKR,37,9,2.35,0.95,1.14
+"Roof (S, optimal tilt)",DIRINT_Bugler,38,31,2.65,0.82,1.93
+"Roof (S, optimal tilt)",DISC_Bugler,39,33,2.98,0.77,2.15
+"Roof (S, optimal tilt)",BRL_Bugler,40,34,3.06,0.91,2.25
+Façade S (equator-facing),Yang4_Perez,1,9,2.98,-0.32,2.5
+Façade S (equator-facing),Starke1_Perez,2,2,3.22,0.45,2.41
+Façade S (equator-facing),Paulescu1_Perez,3,1,3.22,0.46,2.18
+Façade S (equator-facing),Yang5_Perez,4,3,3.11,0.75,2.33
+Façade S (equator-facing),Yang4_HDKR,5,15,3.46,-0.33,3.03
+Façade S (equator-facing),Engerer2_Perez,6,8,3.75,0.13,2.78
+Façade S (equator-facing),Starke1_HDKR,7,6,3.74,0.31,2.55
+Façade S (equator-facing),Yang5_HDKR,8,4,3.56,0.68,2.5
+Façade S (equator-facing),Yang4_Muneer,9,25,3.6,-0.22,4.54
+Façade S (equator-facing),Paulescu1_HDKR,10,11,3.63,0.55,2.89
+Façade S (equator-facing),Paulescu1_Muneer,11,22,3.84,0.19,3.9
+Façade S (equator-facing),Starke3_Perez,12,10,3.37,1.12,2.56
+Façade S (equator-facing),Yang5_Bugler,13,36,4.38,0.22,5.3
+Façade S (equator-facing),Starke1_Muneer,14,20,3.94,0.45,3.87
+Façade S (equator-facing),Engerer2_HDKR,15,12,4.26,-0.07,2.81
+Façade S (equator-facing),Yang5_Muneer,16,23,3.72,0.82,4.0
+Façade S (equator-facing),DIRINDEX_Perez,17,16,3.68,1.6,3.2
+Façade S (equator-facing),Starke1_Bugler,18,38,4.68,-0.23,5.66
+Façade S (equator-facing),Starke3_HDKR,19,5,3.81,1.17,2.74
+Façade S (equator-facing),Yang4_Bugler,20,40,4.35,-0.76,6.54
+Façade S (equator-facing),Starke3_Muneer,21,24,4.01,1.04,3.9
+Façade S (equator-facing),Paulescu1_Bugler,22,35,4.53,0.7,4.93
+Façade S (equator-facing),DIRINT_Perez,23,17,3.9,1.83,3.16
+Façade S (equator-facing),Engerer2_Muneer,24,28,4.49,0.37,4.53
+Façade S (equator-facing),DIRINDEX_HDKR,25,7,4.16,1.67,2.51
+Façade S (equator-facing),Starke3_Bugler,26,30,4.56,1.21,4.3
+Façade S (equator-facing),BRL_Perez,27,18,4.39,1.65,3.28
+Façade S (equator-facing),DIRINT_HDKR,28,14,4.34,1.86,3.17
+Façade S (equator-facing),DIRINDEX_Bugler,29,31,4.95,1.5,4.68
+Façade S (equator-facing),Engerer2_Bugler,30,39,5.57,-0.75,6.51
+Façade S (equator-facing),BRL_HDKR,31,13,4.8,1.34,3.22
+Façade S (equator-facing),DISC_Perez,32,27,4.47,2.59,3.85
+Façade S (equator-facing),DIRINDEX_Muneer,33,32,4.59,2.12,5.06
+Façade S (equator-facing),BRL_Muneer,34,29,5.15,1.18,4.14
+Façade S (equator-facing),DIRINT_Muneer,35,34,4.8,1.97,5.13
+Façade S (equator-facing),BRL_Bugler,36,33,6.02,1.07,4.81
+Façade S (equator-facing),DIRINT_Bugler,37,26,5.29,2.23,3.6
+Façade S (equator-facing),DISC_HDKR,38,19,4.97,2.53,3.62
+Façade S (equator-facing),DISC_Bugler,39,21,5.89,2.63,3.78
+Façade S (equator-facing),DISC_Muneer,40,37,5.59,2.88,5.89
+Façade E,Paulescu1_Perez,1,4,4.52,-0.08,3.8
+Façade E,Yang4_Perez,2,10,4.25,-0.12,4.21
+Façade E,Starke3_Perez,3,8,4.73,-0.08,4.08
+Façade E,Yang4_HDKR,4,17,5.17,-0.1,4.68
+Façade E,Paulescu1_HDKR,5,14,5.3,-0.04,4.88
+Façade E,DIRINDEX_Perez,6,13,5.07,0.32,4.69
+Façade E,Yang5_Perez,7,3,4.36,0.66,4.26
+Façade E,Yang4_Muneer,8,28,5.47,0.04,5.36
+Façade E,Engerer2_Perez,9,9,5.3,0.31,4.61
+Façade E,Yang5_HDKR,10,1,5.2,0.48,4.17
+Façade E,Starke1_Perez,11,7,4.62,0.77,4.43
+Façade E,DIRINDEX_HDKR,12,5,6.14,0.22,4.18
+Façade E,Starke1_HDKR,13,2,5.53,0.55,4.35
+Façade E,Starke3_HDKR,14,12,5.63,-0.39,4.51
+Façade E,Yang5_Bugler,15,32,6.49,0.24,5.85
+Façade E,DIRINT_Perez,16,15,5.21,1.47,4.67
+Façade E,Paulescu1_Muneer,17,18,5.68,-0.48,4.64
+Façade E,Yang5_Muneer,18,19,5.57,0.66,4.72
+Façade E,BRL_Perez,19,22,6.2,0.25,5.43
+Façade E,Yang4_Bugler,20,40,6.43,-0.27,7.41
+Façade E,Engerer2_HDKR,21,6,6.38,0.1,4.14
+Façade E,Starke3_Muneer,22,11,5.97,-0.5,4.1
+Façade E,Starke1_Muneer,23,21,5.97,0.72,4.76
+Façade E,Paulescu1_Bugler,24,35,6.75,-0.29,6.33
+Façade E,Starke1_Bugler,25,31,6.94,0.36,5.71
+Façade E,DIRINDEX_Bugler,26,37,7.77,-0.11,7.3
+Façade E,DISC_Perez,27,29,6.0,2.41,5.69
+Façade E,Engerer2_Bugler,28,38,8.21,-0.11,7.57
+Façade E,BRL_HDKR,29,23,7.07,-0.44,4.96
+Façade E,DIRINT_HDKR,30,16,6.27,1.33,5.1
+Façade E,Starke3_Bugler,31,34,6.96,-0.71,6.08
+Façade E,DIRINDEX_Muneer,32,30,6.66,0.83,5.61
+Façade E,Engerer2_Muneer,33,27,6.91,0.64,5.56
+Façade E,BRL_Muneer,34,20,7.69,-0.57,4.73
+Façade E,DIRINT_Muneer,35,33,6.88,1.49,6.32
+Façade E,DISC_HDKR,36,26,7.21,2.17,5.51
+Façade E,DIRINT_Bugler,37,25,8.0,1.92,5.05
+Façade E,BRL_Bugler,38,36,9.2,-1.04,6.13
+Façade E,DISC_Muneer,39,39,8.03,2.64,7.37
+Façade E,DISC_Bugler,40,24,9.14,2.79,5.37
+Façade W,Paulescu1_Perez,1,4,5.05,-0.21,3.92
+Façade W,Starke3_Perez,2,6,5.15,0.5,4.34
+Façade W,Yang5_Perez,3,3,4.66,0.7,4.48
+Façade W,Paulescu1_HDKR,4,14,5.79,-0.13,5.11
+Façade W,Starke1_Perez,5,7,5.17,0.62,4.66
+Façade W,Yang5_HDKR,6,2,5.51,0.57,4.42
+Façade W,Yang4_Perez,7,13,4.74,-0.8,4.57
+Façade W,DIRINDEX_Perez,8,8,5.29,0.71,4.77
+Façade W,Engerer2_Perez,9,18,5.87,-0.5,5.03
+Façade W,Starke3_HDKR,10,9,6.04,0.28,4.78
+Façade W,Starke1_HDKR,11,5,6.06,0.46,4.55
+Façade W,Yang5_Bugler,12,33,6.83,0.48,5.95
+Façade W,Starke3_Muneer,13,11,6.35,0.15,4.33
+Façade W,Yang4_HDKR,14,24,5.62,-0.86,5.2
+Façade W,DIRINT_Perez,15,15,5.56,1.54,4.78
+Façade W,Yang5_Muneer,16,17,5.9,0.74,4.83
+Façade W,Yang4_Muneer,17,25,5.95,-0.7,5.35
+Façade W,Paulescu1_Muneer,18,12,6.18,-0.56,4.73
+Façade W,DIRINDEX_HDKR,19,1,6.39,0.68,4.21
+Façade W,Starke1_Muneer,20,19,6.5,0.63,4.89
+Façade W,Paulescu1_Bugler,21,37,7.34,-0.39,6.77
+Façade W,BRL_HDKR,22,20,7.54,0.07,5.09
+Façade W,Starke3_Bugler,23,31,7.44,0.33,5.62
+Façade W,Starke1_Bugler,24,35,7.59,0.36,6.12
+Façade W,Engerer2_Muneer,25,26,7.44,-0.18,5.66
+Façade W,BRL_Perez,26,21,6.69,0.69,5.61
+Façade W,DISC_Perez,27,29,6.34,2.55,5.87
+Façade W,Yang4_Bugler,28,40,6.97,-1.13,8.22
+Façade W,Engerer2_HDKR,29,10,6.9,-0.75,4.74
+Façade W,BRL_Muneer,30,22,8.12,-0.08,5.0
+Façade W,DIRINT_HDKR,31,16,6.61,1.46,5.26
+Façade W,DIRINDEX_Bugler,32,36,8.03,0.66,7.24
+Façade W,DIRINDEX_Muneer,33,30,6.96,1.28,5.9
+Façade W,BRL_Bugler,34,34,9.8,-0.12,5.96
+Façade W,DIRINT_Muneer,35,32,7.21,1.61,6.5
+Façade W,Engerer2_Bugler,36,39,8.87,-1.06,8.36
+Façade W,DISC_HDKR,37,28,7.57,2.38,5.65
+Façade W,DIRINT_Bugler,38,27,8.47,2.24,5.21
+Façade W,DISC_Muneer,39,38,8.4,2.84,7.54
+Façade W,DISC_Bugler,40,23,9.64,3.22,5.48
+Façade N (pole-facing),Yang5_Perez,1,22,6.46,0.38,9.24
+Façade N (pole-facing),Yang4_Perez,2,11,6.26,1.28,8.97
+Façade N (pole-facing),Starke1_Perez,3,23,7.04,0.41,9.46
+Façade N (pole-facing),Yang5_HDKR,4,18,9.03,-0.2,9.8
+Façade N (pole-facing),DISC_Perez,5,34,9.38,0.01,10.5
+Façade N (pole-facing),DIRINT_Perez,6,25,8.17,-0.94,8.64
+Façade N (pole-facing),DIRINDEX_Perez,7,24,7.9,1.29,9.89
+Façade N (pole-facing),Paulescu1_Perez,8,21,6.92,-1.78,8.42
+Façade N (pole-facing),Starke3_Perez,9,30,6.85,-1.95,8.76
+Façade N (pole-facing),Starke1_HDKR,10,19,9.85,-0.23,9.77
+Façade N (pole-facing),Yang5_Muneer,11,10,10.16,0.24,7.31
+Façade N (pole-facing),Yang4_HDKR,12,29,8.97,1.37,11.05
+Façade N (pole-facing),Engerer2_Perez,13,20,8.15,2.04,10.01
+Façade N (pole-facing),Yang5_Bugler,14,2,10.76,0.32,5.55
+Façade N (pole-facing),Paulescu1_HDKR,15,39,9.24,-1.86,11.83
+Façade N (pole-facing),Yang4_Muneer,16,26,9.83,1.56,8.42
+Façade N (pole-facing),BRL_Perez,17,40,9.13,-2.7,11.34
+Façade N (pole-facing),Starke1_Muneer,18,12,11.12,0.19,7.38
+Façade N (pole-facing),Yang4_Bugler,19,15,10.41,1.85,7.82
+Façade N (pole-facing),DIRINDEX_HDKR,20,6,11.25,1.07,8.47
+Façade N (pole-facing),Starke1_Bugler,21,3,11.73,0.29,5.94
+Façade N (pole-facing),Starke3_HDKR,22,35,9.59,-3.07,10.84
+Façade N (pole-facing),Paulescu1_Muneer,23,7,10.46,-2.66,7.49
+Façade N (pole-facing),Engerer2_HDKR,24,14,11.45,1.72,9.25
+Façade N (pole-facing),DIRINT_HDKR,25,33,11.45,-1.74,10.44
+Façade N (pole-facing),Starke3_Muneer,26,1,10.54,-3.13,5.74
+Façade N (pole-facing),DISC_HDKR,27,32,13.31,-0.98,10.17
+Façade N (pole-facing),Paulescu1_Bugler,28,16,11.1,-2.84,8.91
+Façade N (pole-facing),DISC_Muneer,29,36,15.4,0.22,10.98
+Façade N (pole-facing),DIRINT_Muneer,30,27,13.06,-1.22,9.04
+Façade N (pole-facing),DIRINT_Bugler,31,9,13.77,-1.13,8.76
+Façade N (pole-facing),Starke3_Bugler,32,5,11.2,-3.34,7.03
+Façade N (pole-facing),DISC_Bugler,33,28,16.18,0.32,9.52
+Façade N (pole-facing),DIRINDEX_Muneer,34,38,12.7,2.32,10.4
+Façade N (pole-facing),DIRINDEX_Bugler,35,17,13.38,2.23,8.36
+Façade N (pole-facing),BRL_HDKR,36,37,12.1,-4.45,10.2
+Façade N (pole-facing),Engerer2_Muneer,37,31,12.98,2.78,9.83
+Façade N (pole-facing),Engerer2_Bugler,38,13,13.66,3.03,7.63
+Façade N (pole-facing),BRL_Muneer,39,4,14.03,-4.44,7.75
+Façade N (pole-facing),BRL_Bugler,40,8,14.96,-4.81,5.62

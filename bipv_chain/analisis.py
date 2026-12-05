@@ -14,8 +14,10 @@ Functions on matrices already filtered to the common rows of the ensemble (no Na
   cargar_etapa(...)            reads one stage (Dh, GTI, Gc, P_<tec>) of a station and
                                surface on the rows of a mask.
 
-Normalization (G2): rMAE, rRMSE = metric / median of the consensus (main, as in the
-script); nMAE, nRMSE, nMBE = metric / mean of the consensus (additional). In %.
+Normalization (G2): nMAE, nRMSE, nMBE = metric / mean of the consensus, in %; the article and its
+supplement report nMAE only. rMAE, rRMSE (metric / median of the consensus) are still computed for
+compatibility with earlier outputs; within one surface and station they differ from nMAE by a constant
+factor, so rankings and positions are the same.
 The ranking is read as degree of agreement with the consensus, not as "best chain".
 """
 import glob
