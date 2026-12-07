@@ -4,7 +4,7 @@ Figure S of the SLC verification site (outputs of verificacion_slc_v1.py).
 Panel (a): Dh of the 10 models, error against the measured DHI (nMAE) versus the discrepancy with the K10 median.
 Panels (b)-(f): Gc of the 40 chains per surface, error against the level-1 reference (measured components
 transposed with the same family) versus the discrepancy with the K40 median; vertical line: the K40 median.
-Usage: python figura_slc_v1.py --entrada <folder with the CSV files> --salida <png>
+Usage: python figura_slc_v2_nmae.py --entrada <folder with the CSV files> --salida <png>
 """
 import argparse
 import os

@@ -22,7 +22,7 @@ The article runs 40 separation–transposition model chains (10 separation × 4 
 
 **Zenodo record (code and data):** https://doi.org/10.5281/zenodo.24512684
 
-The larger data (1-min output of the 40 chains at Salt Lake City and Golden, the summary of the Salt Lake City verification and the aggregated results of the Argentine stations) are in the Zenodo record of this repository (see *Data*). With the aggregated results, every table and figure of the Argentine stations can be regenerated without the SMN data (step 8 of `run_argentina.bat`).
+The larger datasets (1-min output of the 40 chains at Salt Lake City and Golden, the summary of the Salt Lake City verification and the aggregated results of the Argentine stations) are in the Zenodo record of this repository (see *Data*). With the aggregated results, every table and figure for the Argentine stations can be regenerated without the SMN data (step 8 of `run_argentina.bat`).
 
 ## Data
 
@@ -44,7 +44,7 @@ The article was produced with Python 3.14.2, pandas 3.0.5, numpy 2.5.2, scipy 1.
 
 ## Reproducing the results
 
-1. Argentine stations (needs the SMN data): set `BIPV_DATA_RAW`, `BIPV_OUT` and `BIPV_RESULTS`, then run `run_argentina.bat`. Without the SMN data, copy `argentina_aggregated/` of the Zenodo record as `BIPV_RESULTS` and run only step 8 (figures and tables).
+1. Argentine stations (requires the SMN data): set `BIPV_DATA_RAW`, `BIPV_OUT` and `BIPV_RESULTS`, then run `run_argentina.bat`. Without the SMN data, copy `argentina_aggregated/` of the Zenodo record as `BIPV_RESULTS` and run only step 8 (figures and tables).
 2. Verification sites: see `verification/README.md`.
 3. Tables and figures: see `docs/REPRODUCE.md`.
 
