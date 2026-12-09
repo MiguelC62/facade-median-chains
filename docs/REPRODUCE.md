@@ -18,8 +18,9 @@ the submitted version (tables: same numbers; figures: same images).
 | Table 7 (downstream components, Q_E, Q_R) | `sp1_espectral_fase4_v1.py`, `sensibilidad_fase4_v1.py` [4], `a2_turbidez_fase4_v1.py` [5], `componentes_evans_v1.py` [7], `tabla7_componentes_v1.py` and `tablas_latex_v2.py` [8] | `Etapa1_revision/`, `Paper/en/tables_...tex` |
 | Fig. 1 (chain diagram) | `figuras_paper_fig1_v2.py --out <folder>` (replaces Fig. 1 of `figuras_paper_fig12_v1.py`) | `Fig1_en.png` |
 | Fig. 2 (map) | `figuras_paper_fig12_v1.py` [8] (map outlines: `data/sudamerica_ne10m.geojson`) | `Paper/en/fig1_mapa.png` |
-| Figs. 3, 4, 6, 7 | `figuras_paper_v3_orientacion.py` [8] (after `tabla7_componentes_v1.py` and `figuras_paper_v1.py`) | `Paper/en/fig3_propagacion.png`, `fig4_mapas_nMAE_Gc.png`, `fig6_ranking.png`, `fig8_O2.png` (Fig. 7) |
-| Fig. 5 (downstream components) | `figura5_componentes_v4.py --resultados <03_Results> --salida <folder>` (same data as Table 7) | `fig5_componentes_v4.png` |
+| Fig. 4 | `figuras_paper_v3_orientacion.py` [8] (after `tabla7_componentes_v1.py` and `figuras_paper_v1.py`) | `Paper/en/fig4_mapas_nMAE_Gc.png` |
+| Figs. 3, 6, 7 | `figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>` (same data as `figuras_paper_v3_orientacion.py`, labels with subscripts) | `fig3_propagacion_v4.png`, `fig6_ranking_v4.png`, `fig8_O2_v4.png` (Fig. 7) |
+| Fig. 5 (downstream components) | `figura5_componentes_v5.py --resultados <03_Results> --salida <folder>` (same data as Table 7) | `fig5_componentes_v5.png` |
 
 ## Supplementary material
 
@@ -31,7 +32,7 @@ the submitted version (tables: same numbers; figures: same images).
 | Text S4, Fig. S2 (clear sky) | `revision_TL_v1.py`, `contraste_mcclear_v1.py` [5], `figuras_suplementario_grandes_v1.py` [8] |
 | Text S5 (Köppen classes, USH) | `koppen_estaciones_v1.py` |
 | Text S6, Tables S6–S7, Fig. S3 (Rayleigh limit) | `diagnostico_rayleigh_v1.py`, dataset and analysis without control, `comparacion_I3_v1.py` [6], `figuras_suplementario_v1.py` [8] |
-| Text S7, Table S8, data file S9, Fig. S4 (perovskite) | `config/technologies.py` (Table S8); `sensibilidad_fase4_v1.py` [4], `tablas_latex_v2.py` (S9), `figura5_componentes_v4.py` (Fig. S4, `figS4_componentes_perovskita_v4.png`) [8] |
+| Text S7, Table S8, data file S9, Fig. S4 (perovskite) | `config/technologies.py` (Table S8); `sensibilidad_fase4_v1.py` [4], `tablas_latex_v2.py` (S9), `figura5_componentes_v5.py` (Fig. S4, `figS4_componentes_perovskita_v5.png`) [8] |
 | Text S8 (framework details; separation models vs pvlib) | `bipv_chain/separacion.py`, `bipv_chain/analisis.py` |
 | Text S9, data files S10–S12 (robustness) | `robustez_fase5_v1.py` [7], `tablas_robustez_S16_S18_v1.py` (the script also computes a K50 design with Perez–Driesse, which is not used in the article and whose rows are not in `TableS11_decomposition_variants.csv`); isotropic K50 ranking (last paragraph of Text S9): `i2_isotropico_v7_v1.py --datos <folder with bipv_python_v7> --salida <folder>` |
 | Data file S18 (thermal model, mounting, wind; efficiency without upper limit, as Table 7) | `tabla_S18_sin_tope_v1.py --resultados <03_Results> --salida <folder>` (after `componentes_evans_v1.py` [7] and `sensibilidad_fase4_v1.py` [4]) |
