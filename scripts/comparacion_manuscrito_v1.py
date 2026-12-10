@@ -1,4 +1,4 @@
-"""X-MS: comparison with the sub-ensemble of the previous work (Condori and Duran, MC-MCE).
+"""X-MS: comparison with the sub-ensemble of the previous work (Condorí and Duran, MC-MCE).
 
 Sub-ensemble K12 = 6 separation models of the manuscript (yang5, yang4, starke1, starke3, engerer2 and BRL; the manuscript used
 BRL2, with refitted coefficients; here BRL with the original coefficients) × 2 transpositions (muneer, perez).
