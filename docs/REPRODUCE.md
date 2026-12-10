@@ -19,14 +19,16 @@ the submitted version (tables: same numbers; figures: same images).
 | Fig. 1 (chain diagram) | `figuras_paper_fig1_v2.py --out <folder>` (replaces Fig. 1 of `figuras_paper_fig12_v1.py`) | `Fig1_en.png` |
 | Fig. 2 (map) | `figuras_paper_fig12_v1.py` [8] (map outlines: `data/sudamerica_ne10m.geojson`) | `Paper/en/fig1_mapa.png` |
 | Fig. 4 | `figuras_paper_v3_orientacion.py` [8] (after `tabla7_componentes_v1.py` and `figuras_paper_v1.py`) | `Paper/en/fig4_mapas_nMAE_Gc.png` |
-| Figs. 3, 6, 7 | `figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>` (same data as `figuras_paper_v3_orientacion.py`, labels with subscripts) | `fig3_propagacion_v4.png`, `fig6_ranking_v4.png`, `fig8_O2_v4.png` (Fig. 7) |
+| Figs. 3, 6, 7 | `figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>` (same data as `figuras_paper_v3_orientacion.py`, labels with subscripts) | `fig3_propagacion_v4.png`, `fig6_ranking_v4.png`, `fig8_O2_v4.png` (earlier Fig. 7) |
+| Fig. 7 (submitted) | `figuras_paper_v5_fig7.py --resultados <03_Results> --salida <folder>` (as `fig8_O2_v4.png`, with larger station codes spread apart by leader lines) | `fig7_O2_v5.png` |
 | Fig. 5 (downstream components) | `figura5_componentes_v5.py --resultados <03_Results> --salida <folder>` (same data as Table 7) | `fig5_componentes_v5.png` |
 
-**Submitted figure files.** The scripts above write the figures at 300 dpi. The files submitted to the journal (Figs. 1, 3, 4, 5 and 7) were written at 400 dpi, which gives at least 500 dpi at the published width of 190 mm, by running the same scripts through `scripts/figuras_envio_dpi.py`, which changes only the dpi and, for Figs. 3, 5 and 7, enlarges any text that would print below 7 pt at 190 mm (the vertical station codes of Fig. 7 keep their size, since they would overlap):
+**Submitted figure files.** The scripts above write the figures at 300 dpi. The files submitted to the journal (Figs. 1, 3, 4, 5 and 7) were written at 400 dpi, which gives at least 500 dpi at the published width of 190 mm, by running the same scripts through `scripts/figuras_envio_dpi.py`, which changes only the dpi and, for Figs. 3, 5 and 7, enlarges any text that would print below 7 pt at 190 mm (in Fig. 7 the station codes are already drawn at about 8 pt by `figuras_paper_v5_fig7.py`):
 
 ```
 python scripts/figuras_envio_dpi.py 400 scripts/figuras_paper_fig1_v2.py --out <folder>
-python scripts/figuras_envio_dpi.py 400 --min-pt 7 --keep-rotated-annotations scripts/figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>   # Figs. 3 and 7
+python scripts/figuras_envio_dpi.py 400 --min-pt 7 --keep-rotated-annotations scripts/figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>   # Fig. 3
+python scripts/figuras_envio_dpi.py 400 --min-pt 7 scripts/figuras_paper_v5_fig7.py --resultados <03_Results> --salida <folder>   # Fig. 7
 python scripts/figuras_envio_dpi.py 400 scripts/figuras_paper_v3_orientacion.py --resultados <03_Results> --salida <folder>  # Fig. 4
 python scripts/figuras_envio_dpi.py 400 --min-pt 7 scripts/figura5_componentes_v5.py --resultados <03_Results> --salida <folder>   # Fig. 5 (and Fig. S4)
 ```
@@ -49,7 +51,7 @@ Fig. 2 (published at one column, 90 mm) and Fig. 6 (500 dpi in `figuras_paper_v4
 | Data file S18 (thermal model, mounting, wind; efficiency without upper limit, as Table 7) | `tabla_S18_sin_tope_v1.py --resultados <03_Results> --salida <folder>` (after `componentes_evans_v1.py` [7] and `sensibilidad_fase4_v1.py` [4]) |
 | Text S10, data files S13, S14, S17, S20, Tables S15, S16, S19, Figs. S5–S8 | `analisis_base_fase3_v1.py`, `c1_agrupado_fase3_v1.py`, `g10_o1_o2_fase3_v1.py` [3], `suplementarios_fase4_v1.py`, `comparacion_manuscrito_v1.py` [6], `figuras_suplementario_v1.py`, `figuras_suplementario_grandes_v1.py` [8]; Fig. S6 (nMAE of P): `figS6_P_nMAE_v1.py --resultados <03_Results> --salida <folder>`; nMAE of Tables S15 and S16: `tablaS15_trimestral_nMAE_v1.py` and `tablaS16_cielo_despejado_nMAE_v1.py` (`--datos <folder with the bipv_python_* datasets> --salida <folder>`; they also write rMAE, which reproduces the earlier values) |
 | Text S11, Table S21 (efficiency without cap, energy decomposition) | `componentes_evans_v1.py` [7], `tablas_latex_v2.py` [8] |
-| Text S12, Table S22, data file S22 (Huld) | `huld_fase6_v1.py` [7], `tablas_latex_v2.py` [8] |
+| Text S12, Table S22, data file S22 (Huld) | `huld_fase6_v1.py` [7] (PVGIS-5 coefficients by default; the PVGIS-6 rows with `--k-version pvgis6 --etiqueta v7_pvgis6 --salida <03_Results>/Fase6_huld_pvgis6`), `tablas_latex_v2.py` [8] |
 | Data files (CSV) of the supplement | written by the scripts above (`Paper/en/suplementario/tablaS*.csv`, `Fase5_robustez/`, `Fase6_huld/`); `traducir_csv_suplemento_v1.py` translates column names and values to English. The files in `data_files/` are the ones submitted. |
 
 ## Notes

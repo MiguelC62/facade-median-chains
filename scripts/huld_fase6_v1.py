@@ -70,9 +70,9 @@ def p_evans(G, tc, tec):
     return np.where(G > 0, G * eff * INVERSOR, 0.0)
 
 
-def p_huld(G, tm, tec, celda):
+def p_huld(G, tm, tec, celda, kv="pvgis5"):
     with np.errstate(divide="ignore", invalid="ignore"):
-        p = pvlib.pvarray.huld(G, tm, pdc0=tec["eta_ref"] * 1000.0, cell_type=celda, k_version="pvgis5")
+        p = pvlib.pvarray.huld(G, tm, pdc0=tec["eta_ref"] * 1000.0, cell_type=celda, k_version=kv)
     p = np.where(np.isfinite(p) & (G > 1.0), p, 0.0)
     return np.clip(p, 0, None) * INVERSOR
 
@@ -124,9 +124,9 @@ def correr(a, est, sup):
     tc, tmod = termico(G, ex["Ta"], ws, mnt)
     P_ev = p_evans(G, tc, tec)
     control = 100 * abs(P_ev.sum() / Xp.sum() - 1)              # recomputed vs stored base P (energy, %)
-    P_hu = p_huld(G, tmod, tec, celda)
+    P_hu = p_huld(G, tmod, tec, celda, a.k_version)
     with np.errstate(divide="ignore", invalid="ignore"):
-        rel = p_huld(G, np.full_like(G, 25.0), tec, celda) / (INVERSOR * tec["eta_ref"] * G)
+        rel = p_huld(G, np.full_like(G, 25.0), tec, celda, a.k_version) / (INVERSOR * tec["eta_ref"] * G)
     rel = np.where(np.isfinite(rel) & (G > 1.0), rel, 0.0)
     P_hg = Xp * rel
     del G, tc, tmod
@@ -173,6 +173,8 @@ def main():
     ap.add_argument("--estaciones", nargs="+", default=ESTACIONES)
     ap.add_argument("--superficies", nargs="+", default=SUPERFICIES)
     ap.add_argument("--etiqueta", default="v7")
+    ap.add_argument("--k-version", default="pvgis5", choices=["pvgis5", "pvgis6"],
+                    help="Huld coefficients: pvgis5 (Huld et al. 2011/2010, as in the article) or pvgis6 (Chatzipanagi et al. 2025)")
     ap.add_argument("--rehacer", action="store_true")
     ap.add_argument("--solo-consolidar", action="store_true")
     a = ap.parse_args()
