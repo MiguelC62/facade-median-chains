@@ -22,13 +22,13 @@ the submitted version (tables: same numbers; figures: same images).
 | Figs. 3, 6, 7 | `figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>` (same data as `figuras_paper_v3_orientacion.py`, labels with subscripts) | `fig3_propagacion_v4.png`, `fig6_ranking_v4.png`, `fig8_O2_v4.png` (Fig. 7) |
 | Fig. 5 (downstream components) | `figura5_componentes_v5.py --resultados <03_Results> --salida <folder>` (same data as Table 7) | `fig5_componentes_v5.png` |
 
-**Submitted figure files.** The scripts above write the figures at 300 dpi. The files submitted to the journal (Figs. 1, 3, 4, 5 and 7) were written at 400 dpi, which gives at least 500 dpi at the published width of 190 mm, by running the same scripts through `scripts/figuras_envio_dpi.py`, which only changes the dpi:
+**Submitted figure files.** The scripts above write the figures at 300 dpi. The files submitted to the journal (Figs. 1, 3, 4, 5 and 7) were written at 400 dpi, which gives at least 500 dpi at the published width of 190 mm, by running the same scripts through `scripts/figuras_envio_dpi.py`, which changes only the dpi and, for Figs. 3, 5 and 7, enlarges any text that would print below 7 pt at 190 mm (the vertical station codes of Fig. 7 keep their size, since they would overlap):
 
 ```
 python scripts/figuras_envio_dpi.py 400 scripts/figuras_paper_fig1_v2.py --out <folder>
-python scripts/figuras_envio_dpi.py 400 scripts/figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>   # Figs. 3 and 7
+python scripts/figuras_envio_dpi.py 400 --min-pt 7 --keep-rotated-annotations scripts/figuras_paper_v4_subindices.py --resultados <03_Results> --salida <folder>   # Figs. 3 and 7
 python scripts/figuras_envio_dpi.py 400 scripts/figuras_paper_v3_orientacion.py --resultados <03_Results> --salida <folder>  # Fig. 4
-python scripts/figuras_envio_dpi.py 400 scripts/figura5_componentes_v5.py --resultados <03_Results> --salida <folder>
+python scripts/figuras_envio_dpi.py 400 --min-pt 7 scripts/figura5_componentes_v5.py --resultados <03_Results> --salida <folder>   # Fig. 5 (and Fig. S4)
 ```
 
 Fig. 2 (published at one column, 90 mm) and Fig. 6 (500 dpi in `figuras_paper_v4_subindices.py`) are used as written by their scripts.
