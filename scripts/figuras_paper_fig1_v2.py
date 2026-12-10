@@ -64,7 +64,7 @@ def fig1(idioma, out):
           r"Metrics: nMAE, $R_s$ = nMAE$_s$ / nMAE$_{s-1}$, separation × transposition ANOVA, rank-sum ranking" "\n"
           r"Per station; pooled = median of 10 stations · Sensitivity: $Q_\mathrm{E}$, $Q_\mathrm{R}$" "\n"
           f"Verification: SLC (measured {Dh}) and GLD (measured tilted and vertical planes)"),
-         color="#898781", fondo="#f4f3ee")
+         color=INK, fondo="#f4f3ee")
     for x in (34.5, 59.5, 80.5, 104.5):
         ax.plot([x, x], [y - 0.9, 19.6], color=GRID, lw=1.3, ls=(0, (2, 2)))
     fig.savefig(out, bbox_inches="tight", dpi=300)

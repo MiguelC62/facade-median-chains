@@ -21,7 +21,7 @@ MARK = {"muneer": "o", "perez": "s", "hdkr": "D", "bugler": "^"}
 NOM_FAM = {"muneer": "Muneer", "perez": "Perez", "hdkr": "HDKR", "bugler": "Bugler"}
 SEPS = ["BRL", "engerer2", "starke1", "starke3", "yang4", "yang5", "DIRINDEX", "Paulescu1", "DISC", "DIRINT"]
 NOM_SEP = {s: (s[0].upper() + s[1:] if s.islower() else s) for s in SEPS}
-INK, MUTED, GRID = "#1f2328", "#8a8f98", "#e6e6e6"
+INK, MUTED, GRID = "#0b0b0b", "#0b0b0b", "#e6e6e6"   # 9 Dec 2026: black for contrast
 SUP = [("optima_norte", "Roof (S, optimal tilt)"), ("vertical_sur", "Façade S (equator-facing)"),
        ("vertical_este", "Façade E"), ("vertical_oeste", "Façade W"), ("vertical_norte", "Façade N (pole-facing)")]
 

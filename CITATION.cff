@@ -11,10 +11,10 @@ identifiers:
     description: "Zenodo record with the code (v1.0.0) and the data"
 license: MIT
 authors:
-  - family-names: Condori
+  - family-names: Condorí
     given-names: Miguel
     orcid: "https://orcid.org/0000-0001-7437-1697"
-    affiliation: "INENCO, Universidad Nacional de Salta – CONICET"
+    affiliation: "INENCO, Universidad Nacional de Salta – CONICET; Department of Physics and Astronomy, Brigham Young University"
   - family-names: Duran
     given-names: Rodrigo
     orcid: "https://orcid.org/0000-0002-3957-9510"
@@ -35,7 +35,7 @@ preferred-citation:
   type: article
   title: "The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements: verification and sources of uncertainty across 40 model chains"
   authors:
-    - family-names: Condori
+    - family-names: Condorí
       given-names: Miguel
     - family-names: Duran
       given-names: Rodrigo

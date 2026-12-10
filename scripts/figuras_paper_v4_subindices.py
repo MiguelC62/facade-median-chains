@@ -63,6 +63,7 @@ def main():
     fig3(p1, os.path.join(a.salida, "fig3_propagacion_v4.png"))
     fig7(pd.read_csv(os.path.join(R, "Fase3", f"cierre_{et}", f"F3_O2_por_estacion_{et}.csv")), p1, t,
          os.path.join(a.salida, "fig8_O2_v4.png"))
+    plt.rcParams["savefig.dpi"] = 500   # Fig. 6 at 500 dpi (Elsevier, line art with text)
     F.fig6(pd.read_csv(os.path.join(b, f"F3_metricas_ranking_{et}.csv")), t, os.path.join(a.salida, "fig6_ranking_v4.png"))
     print("done:", a.salida)
 

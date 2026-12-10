@@ -27,8 +27,9 @@ SEPS = ["BRL", "engerer2", "starke1", "starke3", "DIRINDEX", "Paulescu1", "yang4
 FAMS = ["muneer", "perez", "hdkr", "bugler"]
 AZUL = LinearSegmentedColormap.from_list("azul", ["#cde2fb", "#86b6ef", "#3987e5", "#1c5cab", "#0d366b"])
 CAT = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"]
-INK, INK2, MUTED, GRID = "#0b0b0b", "#52514e", "#898781", "#e1e0d9"
-plt.rcParams.update({"font.size": 9, "axes.edgecolor": "#c3c2b7", "axes.labelcolor": INK2,
+# 9 Dec 2026: text, labels, ticks and axes in black for contrast (were grey #52514e, #898781, #c3c2b7)
+INK, INK2, MUTED, GRID = "#0b0b0b", "#0b0b0b", "#0b0b0b", "#e1e0d9"
+plt.rcParams.update({"font.size": 9, "axes.edgecolor": "#0b0b0b", "axes.labelcolor": INK2,
                      "xtick.color": INK2, "ytick.color": INK2, "axes.titlecolor": INK,
                      "figure.facecolor": "white", "savefig.dpi": 200})
 

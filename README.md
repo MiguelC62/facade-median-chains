@@ -2,7 +2,7 @@
 
 Code and data for the article
 
-> Condori, M., Duran, R., Colton, J.S. *The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements: verification and sources of uncertainty across 40 model chains.* Submitted to *Solar Energy* (2026).
+> Condorí, M., Duran, R., Colton, J.S. *The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements: verification and sources of uncertainty across 40 model chains.* Submitted to *Solar Energy* (2026).
 
 The article runs 40 separation–transposition model chains (10 separation × 4 transposition models) with 1-min global horizontal irradiance at ten stations in Argentina, for an optimally tilted roof and four vertical façades, down to PV power. It then verifies the ensemble median against measured diffuse irradiance at Salt Lake City (NOAA SOLRAD) and against measured tilted and vertical planes at Golden (NREL SRRL BMS).
 
@@ -56,8 +56,8 @@ Code: MIT (`LICENSE`). Data and results: CC BY 4.0 (`LICENSE-data.md`).
 
 ## Citation
 
-See `CITATION.cff`. Please cite the article and the Zenodo record: Condori, M., Duran, R., Colton, J.S. (2026). Code and data for "The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements: verification and sources of uncertainty across 40 model chains" (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24512684
+See `CITATION.cff`. Please cite the article and the Zenodo record: Condorí, M., Duran, R., Colton, J.S. (2026). Code and data for "The ensemble median as an estimate of façade irradiance for BIPV without plane-of-array measurements: verification and sources of uncertainty across 40 model chains" (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24512684
 
 ## Contact
 
-Miguel Condori, INENCO (UNSa–CONICET), Salta, Argentina — macondori@conicet.gov.ar
+Miguel Condorí, INENCO (UNSa–CONICET), Salta, Argentina, and Department of Physics and Astronomy, Brigham Young University, Provo, UT, USA — macondori@conicet.gov.ar
